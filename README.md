@@ -88,6 +88,10 @@ One of the main challenges was integrating the user interface, application logic
 
 The project strengthened my understanding of mobile application development, client-server architecture, database-backed systems, and collaborative development.
 
+## Technical Documentation
+
+[View the SmartTracker Architecture Presentation](docs/SmartTracker-Architecture.pdf)
+
 ## Project Status and Source Code
 
 SmartTracker is a functional academic prototype developed in a local environment. Production deployment would require additional security hardening, including authentication and transport protection.
